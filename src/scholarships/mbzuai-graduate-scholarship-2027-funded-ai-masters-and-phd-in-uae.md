@@ -3,7 +3,7 @@ title: MBZUAI Graduate Scholarship 2027 Funded AI Masters and PhD in UAE
 type: Scholarship
 country: United Arab Emirates
 official_url: https://mbzuai.ac.ae/study/admission-process
-deadline: 2027-01-15
+deadline: 2026-12-15
 summary: MBZUAI in Abu Dhabi offers funded Master's and PhD study in artificial intelligence for Fall 2027. Funded international students get free tuition, a monthly stipend of AED 17,500 (PhD) or AED 15,500 (MSc), an annual flight home, health insurance and a UAE residence visa. PhD funding is guaranteed; MSc funding is not.
 levels:
   - masters
