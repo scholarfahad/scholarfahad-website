@@ -1,6 +1,6 @@
 ---
 title: KINDLING Global Summit 2027 in Kuala Lumpur Malaysia
-type: Scholarship
+type: Conference
 country: Malaysia
 official_url: https://kindlingglobalsummit.com/apply
 deadline: 2027-01-05
