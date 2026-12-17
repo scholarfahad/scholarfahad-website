@@ -2,7 +2,7 @@
 title: ISTA PhD Program 2027 in Austria
 type: Scholarship
 country: Austria
-official_url: https://ista.ac.at/en/education/application/
+official_url: https://phd.pages.ist.ac.at/phd-application-admission/?
 deadline: 2027-01-08
 summary: The Institute of Science and Technology Austria (ISTA), near Vienna, offers fully funded PhD positions for students of all nationalities with a Bachelor's or Master's degree in STEM and life sciences. PhD students are employed by ISTA on a salary of EUR 3,053 to 3,673 gross a month, paid 14 times a year, with no tuition or application fees. The programme starts in September 2027.
 levels:
