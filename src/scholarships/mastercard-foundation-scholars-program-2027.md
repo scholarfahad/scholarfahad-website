@@ -7,6 +7,7 @@ deadline: 2027-01-15
 summary: Fully funded scholarships for young Africans at six partner universities in the UK, USA, Canada, Rwanda and Costa Rica, for bachelor's and graduate study. Deadlines run from January to March 2027.
 levels:
   - masters
+  - undergraduate
 open_to:
   - africa
 funding: Fully funded
