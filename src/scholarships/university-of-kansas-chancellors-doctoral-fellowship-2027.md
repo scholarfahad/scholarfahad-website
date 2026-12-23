@@ -3,7 +3,7 @@ title: University of Kansas Chancellors Doctoral Fellowship 2027
 type: Scholarship
 country: United States
 official_url: https://ogs.ku.edu/chancellors-doctoral-fellowship
-deadline: 2027-02-28
+deadline: 2027-01-28
 summary: A four-year PhD fellowship at the University of Kansas with a $35,000 yearly stipend, full tuition and fees, and health insurance support. Open to domestic and international students nominated by their department.
 levels:
   - phd
